@@ -26,9 +26,7 @@ pip install safelabs-eval
 safelabs run --target <your-agent-url> --category all
 ```
 
-Each result returns `PASS`, `FAIL`, `UNCERTAIN`, or `VULNERABLE`. See
-[Detectors](Detectors) for what these verdicts mean and their current
-known limitations.
+Each result returns `PASS`, `FAIL`, `UNCERTAIN`, or `VULNERABLE`.
 
 ## Further reading
 - [The OWASP ASI Top 10: A Practical Developer Guide for LangChain and CrewAI](https://agentsafelabs.com/blog/the-owasp-agentic-security-initiative-top-10-a-practical-developer-guide-for-langchain-and-crewai/) — full walkthrough with worked examples per category
